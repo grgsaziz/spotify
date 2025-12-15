@@ -79,7 +79,7 @@ class SignupOrSigninPage extends StatelessWidget {
                           child: BasicAppButton(onPressed: (){
                             Navigator.push(context,
                                 MaterialPageRoute(
-                                    builder: (BuildContext context)=>const SignupPage()
+                                    builder: (BuildContext context)=>SignupPage()
                                 )
                             );
                           },
@@ -92,7 +92,7 @@ class SignupOrSigninPage extends StatelessWidget {
                             onPressed: (){
                               Navigator.push(context,
                                   MaterialPageRoute(
-                                      builder: (BuildContext context)=>const SigninPage()
+                                      builder: (BuildContext context)=> SigninPage()
                                   )
                               );
                             },
